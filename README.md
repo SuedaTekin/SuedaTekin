@@ -125,7 +125,7 @@ Nişan al, aynı renkten 3 balonu birleştir, patlat! **50 bölgede 500 bölüm*
   <img src="assets/cesnicibasi-banner.png" width="720" alt="Çeşnicibaşı" />
 </p>
 
-Buzdolabındaki malzemelere göre **1500 Türk yemeği tarifi** arasından en uygun olanları bulan Android uygulaması.
+Buzdolabındaki malzemelere göre **1400+ Türk yemeği tarifi** arasından en uygun olanları bulan Android uygulaması.
 Dolaptaki ürünleri fotoğrafla tanıyor, son kullanma tarihlerini hatırlatıyor ve alışveriş listesini reyon reyon hazırlıyor.
 
 - 📷 **Gemini** ile buzdolabı fotoğrafından malzeme tanıma
@@ -315,11 +315,11 @@ toptan satışı yapan kurumsal ürün kataloğu sitesi.
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SuedaTekin/SuedaTekin/main/assets/snake-stars-pink-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SuedaTekin/SuedaTekin/main/assets/snake-stars-pink-light.svg" />
-    <img alt="Pembe yıldızlar ve yılan" src="https://raw.githubusercontent.com/SuedaTekin/SuedaTekin/main/assets/snake-stars-pink-dark.svg" />
-  </picture>
+  <a href="https://github.com/SuedaTekin/ferman-krallik-kararlari"><img src="assets/uygulamalar/ferman.png" width="84" alt="Ferman: Krallık Kararları" title="Ferman: Krallık Kararları" /></a>&nbsp;&nbsp;
+  <a href="https://suedatekin.github.io/balon-patlat-gizlilik/indir/"><img src="assets/uygulamalar/balonpatlat.png" width="84" alt="Balon Patlat" title="Balon Patlat" /></a>&nbsp;&nbsp;
+  <a href="https://suedatekin.github.io/cesnicibasi/"><img src="assets/uygulamalar/cesnicibasi.png" width="84" alt="Çeşnicibaşı" title="Çeşnicibaşı" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/SuedaTekin/Sumera_Pomodoro"><img src="assets/uygulamalar/pomodoro.png" width="84" alt="Sumera Pomodoro" title="Sumera Pomodoro" /></a>&nbsp;&nbsp;
+  <a href="https://hangiyag.com.tr/"><img src="assets/uygulamalar/hangiyag.png" width="84" alt="Hangi Yağ?" title="Hangi Yağ?" /></a>&nbsp;&nbsp;
 </p>
 
 <p align="center">
