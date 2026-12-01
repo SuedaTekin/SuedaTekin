@@ -315,11 +315,26 @@ toptan satışı yapan kurumsal ürün kataloğu sitesi.
 </p>
 
 <p align="center">
-  <a href="https://github.com/SuedaTekin/ferman-krallik-kararlari"><img src="assets/uygulamalar/ferman.png" width="84" alt="Ferman: Krallık Kararları" title="Ferman: Krallık Kararları" /></a>&nbsp;&nbsp;
-  <a href="https://suedatekin.github.io/balon-patlat-gizlilik/indir/"><img src="assets/uygulamalar/balonpatlat.png" width="84" alt="Balon Patlat" title="Balon Patlat" /></a>&nbsp;&nbsp;
-  <a href="https://suedatekin.github.io/cesnicibasi/"><img src="assets/uygulamalar/cesnicibasi.png" width="84" alt="Çeşnicibaşı" title="Çeşnicibaşı" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/SuedaTekin/Sumera_Pomodoro"><img src="assets/uygulamalar/pomodoro.png" width="84" alt="Sumera Pomodoro" title="Sumera Pomodoro" /></a>&nbsp;&nbsp;
-  <a href="https://hangiyag.com.tr/"><img src="assets/uygulamalar/hangiyag.png" width="84" alt="Hangi Yağ?" title="Hangi Yağ?" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/SuedaTekin/ferman-krallik-kararlari"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/uygulamalar/ferman-koyu.png" />
+    <img src="assets/uygulamalar/ferman-acik.png" width="130" alt="Ferman: Krallık Kararları" title="Ferman: Krallık Kararları" />
+  </picture></a>
+  <a href="https://suedatekin.github.io/balon-patlat-gizlilik/indir/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/uygulamalar/balonpatlat-koyu.png" />
+    <img src="assets/uygulamalar/balonpatlat-acik.png" width="130" alt="Balon Patlat" title="Balon Patlat" />
+  </picture></a>
+  <a href="https://suedatekin.github.io/cesnicibasi/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/uygulamalar/cesnicibasi-koyu.png" />
+    <img src="assets/uygulamalar/cesnicibasi-acik.png" width="130" alt="Çeşnicibaşı" title="Çeşnicibaşı" />
+  </picture></a>
+  <a href="https://github.com/SuedaTekin/Sumera_Pomodoro"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/uygulamalar/pomodoro-koyu.png" />
+    <img src="assets/uygulamalar/pomodoro-acik.png" width="130" alt="Sumera Pomodoro" title="Sumera Pomodoro" />
+  </picture></a>
+  <a href="https://hangiyag.com.tr/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/uygulamalar/hangiyag-koyu.png" />
+    <img src="assets/uygulamalar/hangiyag-acik.png" width="130" alt="Hangi Yağ?" title="Hangi Yağ?" />
+  </picture></a>
 </p>
 
 <p align="center">
