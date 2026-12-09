@@ -24,7 +24,7 @@ Projelerimin büyük çoğunluğu **mobil uygulama geliştirme** üzerine. Yayı
 
 | Alan | Projeler | |
 | --- | --- | --- |
-| 📱 **Mobil Uygulama & Oyun** (Flutter, React Native) | Ferman · Balon Patlat · Çeşnicibaşı · Sumera Pomodoro · Hangi Yağ? | 🟩🟩🟩🟩🟩 |
+| 📱 **Mobil Uygulama & Oyun** (Flutter, React Native) | Ferman · Balon Patlat · Pieces & Us · Çeşnicibaşı · Sumera Pomodoro · Hangi Yağ? | 🟩🟩🟩🟩🟩 |
 | 🌐 **Web & Yönetim Paneli** (PHP, Symfony) | EgzozGross · Workiva · dictionary_project | 🟩🟩🟩🟩⬜ |
 | 🖥️ **Masaüstü** (C#, WinForms) | KanBaS · Visual Programming | 🟩🟩⬜⬜⬜ |
 | 🎓 **Bilgisayar Mühendisliği temelleri** | C, Veri Yapıları, Java, Assembly, MATLAB görüntü işleme | 🟩🟩⬜⬜⬜ |
@@ -201,6 +201,42 @@ Aracın marka, model ve yılına göre doğru motor yağını bulan [hangiyag.co
   <img src="https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
   <a href="https://hangiyag.com.tr/"><img src="https://img.shields.io/badge/hangiyag.com.tr-%E2%86%92-16a34a" /></a>
+</p>
+
+---
+
+### 🧩 Pieces & Us — Çiftler için birlikte puzzle
+
+<img src="assets/piecesandus-icon.png" width="72" align="right" alt="Pieces & Us" />
+
+Sevgilinle aynı puzzle masasında, **gerçek zamanlı** ve **sesli konuşarak** yapboz çözdüğün bir çift uygulaması.
+Kendi fotoğrafını yapboza çevir, birlikte tamamla, biten her puzzle ortak anı albümünüze girsin.
+
+- 🤝 **Canlı ortak masa:** iki telefon aynı tahtada; parça tutma/bırakma kilidi, anlık senkron, kopunca kaldığı yerden devam
+- 🎙️ **WebRTC sesli görüşme:** puzzle bittiğinde bile konuşma sürer, uygulama genelinde görüşme çubuğu
+- 💞 Eşleşme, ilişki seviyesi ve sevgi puanı, günün sorusu, zaman kapsülü mektupları, rozetler
+- 🔔 Push bildirimleriyle partneri masaya davet etme ve dürtme
+- 💎 Abonelikli **Plus** (aylık/yıllık, 7 gün ücretsiz deneme, **tek abonelik çifti kapsar**):
+  - 150–200 parçalık büyük puzzle'lar, kalp ve dalga kesim stilleri
+  - 🎁 Gizli mesajlı **sürpriz puzzle** (belirli bir günde açılabilir)
+  - 📖 Tamamlanan puzzle'lardan **PDF anı kitabı**
+  - 📅 Özel günler takvimi ve hatırlatmalar
+  - ☁️ Albüm ve notlar için **bulut yedekleme**
+  - 🎨 Premium masa temaları, 🎵 program ile sentezlenmiş telifsiz müzik paketleri
+  - 🏆 Haftalık çift görevleri ve "haftanın tacı"
+- 🔐 Satın almalar sunucuda **Google Play Developer API** ile doğrulanır; telefon Plus'ı kendi başına açamaz
+- 🖥️ Kendi **Node.js** relay sunucusu (WebSocket odaları, hesaplar, yedekleme); 165 otomatik test
+- 🌍 5 dil (Türkçe, İngilizce, İspanyolca, Almanca, Portekizce)
+
+<br clear="right" />
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React%20Native-20232A?logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/WebRTC-333333?logo=webrtc&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Play%20Billing-414141?logo=googleplay&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase%20Push-FFCA28?logo=firebase&logoColor=black" />
 </p>
 
 ---
