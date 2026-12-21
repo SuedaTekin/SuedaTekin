@@ -37,6 +37,7 @@ Projelerimin büyük çoğunluğu **mobil uygulama geliştirme** üzerine. Yayı
   <a href="https://egzozgross.com/"><img src="https://img.shields.io/badge/egzozgross.com-Canl%C4%B1%20site-1f8a3c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="egzozgross.com" /></a>
   <a href="https://hangiyag.com.tr/"><img src="https://img.shields.io/badge/hangiyag.com.tr-Canl%C4%B1%20site-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="hangiyag.com.tr" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.suedatekin.cesnicibasi"><img src="https://img.shields.io/badge/%C3%87e%C5%9Fniciba%C5%9F%C4%B1-Google%20Play-1b5e3b?style=for-the-badge&logo=googleplay&logoColor=white" alt="Çeşnicibaşı Google Play'de" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.hangiyag.app"><img src="https://img.shields.io/badge/Hangi%20Ya%C4%9F%3F-Google%20Play-16a34a?style=for-the-badge&logo=googleplay&logoColor=white" alt="Hangi Yağ? Google Play'de" /></a>
   <a href="https://github.com/SuedaTekin/Sumera_Pomodoro/releases/latest"><img src="https://img.shields.io/badge/Sumera%20Pomodoro-APK%20indir-6d4aff?style=for-the-badge&logo=android&logoColor=white" alt="Sumera Pomodoro" /></a>
   <a href="https://github.com/SuedaTekin/ferman-krallik-kararlari/releases/latest"><img src="https://img.shields.io/badge/Ferman-APK%20indir-F39C12?style=for-the-badge&logo=android&logoColor=white" alt="Ferman" /></a>
   <a href="https://suedatekin.github.io/balon-patlat-gizlilik/indir/"><img src="https://img.shields.io/badge/Balon%20Patlat-APK%20indir-FF4E7C?style=for-the-badge&logo=android&logoColor=white" alt="Balon Patlat" /></a>
@@ -188,11 +189,17 @@ Her pomodoroda kişisel gökyüzüne bir yıldız ekleyen, oyunlaştırılmış 
 
 ---
 
-### 🛢️ [Hangi Yağ?](https://hangiyag.com.tr/) — Motor yağı sorgulama uygulaması
+### 🛢️ [Hangi Yağ?](https://play.google.com/store/apps/details?id=com.hangiyag.app) — Motor yağı sorgulama uygulaması
+
+<p align="center">
+  <b>✅ Google Play'de yayında</b><br/>
+  <a href="https://play.google.com/store/apps/details?id=com.hangiyag.app"><img src="assets/google-play-rozet.png" height="64" alt="Google Play'den indirin" /></a>
+</p>
 
 <img src="assets/hangiyag-icon.png" width="72" align="right" alt="Hangi Yağ?" />
 
-Aracın marka, model ve yılına göre doğru motor yağını bulan [hangiyag.com.tr](https://hangiyag.com.tr/) için Android ve iOS uygulaması.
+Aracın marka, model ve yılına göre doğru motor yağını bulan [hangiyag.com.tr](https://hangiyag.com.tr/) için mobil uygulama.
+**Google Play'de yayında**, iOS sürümü App Store için hazırlanıyor. Ücretsiz ve reklamsız.
 250+ marka ve 165.000+ araç varyantı, şasi numarasıyla sorgu ve muadil yağ karşılaştırması.
 
 - 📱 **Expo + React Native** ile tek kod tabanından Android ve iOS
@@ -209,6 +216,7 @@ Aracın marka, model ve yılına göre doğru motor yağını bulan [hangiyag.co
   <img src="https://img.shields.io/badge/React%20Native-20232A?logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
+  <a href="https://play.google.com/store/apps/details?id=com.hangiyag.app"><img src="https://img.shields.io/badge/Google%20Play-%C4%B0ndir-16a34a?logo=googleplay&logoColor=white" /></a>
   <a href="https://hangiyag.com.tr/"><img src="https://img.shields.io/badge/hangiyag.com.tr-%E2%86%92-16a34a" /></a>
 </p>
 
@@ -376,7 +384,7 @@ toptan satışı yapan kurumsal ürün kataloğu sitesi.
     <source media="(prefers-color-scheme: dark)" srcset="assets/uygulamalar/pomodoro-koyu.png" />
     <img src="assets/uygulamalar/pomodoro-acik.png" width="130" alt="Sumera Pomodoro" title="Sumera Pomodoro" />
   </picture></a>
-  <a href="https://hangiyag.com.tr/"><picture>
+  <a href="https://play.google.com/store/apps/details?id=com.hangiyag.app"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/uygulamalar/hangiyag-koyu.png" />
     <img src="assets/uygulamalar/hangiyag-acik.png" width="130" alt="Hangi Yağ?" title="Hangi Yağ?" />
   </picture></a>
