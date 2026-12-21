@@ -36,7 +36,7 @@ Projelerimin büyük çoğunluğu **mobil uygulama geliştirme** üzerine. Yayı
 <p align="center">
   <a href="https://egzozgross.com/"><img src="https://img.shields.io/badge/egzozgross.com-Canl%C4%B1%20site-1f8a3c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="egzozgross.com" /></a>
   <a href="https://hangiyag.com.tr/"><img src="https://img.shields.io/badge/hangiyag.com.tr-Canl%C4%B1%20site-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="hangiyag.com.tr" /></a>
-  <a href="https://suedatekin.github.io/cesnicibasi/"><img src="https://img.shields.io/badge/%C3%87e%C5%9Fniciba%C5%9F%C4%B1-Web%20sayfas%C4%B1-1b5e3b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Çeşnicibaşı" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.suedatekin.cesnicibasi"><img src="https://img.shields.io/badge/%C3%87e%C5%9Fniciba%C5%9F%C4%B1-Google%20Play-1b5e3b?style=for-the-badge&logo=googleplay&logoColor=white" alt="Çeşnicibaşı Google Play'de" /></a>
   <a href="https://github.com/SuedaTekin/Sumera_Pomodoro/releases/latest"><img src="https://img.shields.io/badge/Sumera%20Pomodoro-APK%20indir-6d4aff?style=for-the-badge&logo=android&logoColor=white" alt="Sumera Pomodoro" /></a>
   <a href="https://github.com/SuedaTekin/ferman-krallik-kararlari/releases/latest"><img src="https://img.shields.io/badge/Ferman-APK%20indir-F39C12?style=for-the-badge&logo=android&logoColor=white" alt="Ferman" /></a>
   <a href="https://suedatekin.github.io/balon-patlat-gizlilik/indir/"><img src="https://img.shields.io/badge/Balon%20Patlat-APK%20indir-FF4E7C?style=for-the-badge&logo=android&logoColor=white" alt="Balon Patlat" /></a>
@@ -119,13 +119,18 @@ Nişan al, aynı renkten 3 balonu birleştir, patlat! **50 bölgede 500 bölüm*
 
 ---
 
-### 🍲 Çeşnicibaşı — Yapay zekâ destekli mutfak asistanı
+### 🍲 [Çeşnicibaşı: Türk Tarifleri](https://play.google.com/store/apps/details?id=com.suedatekin.cesnicibasi) — Yapay zekâ destekli mutfak asistanı
 
 <p align="center">
-  <img src="assets/cesnicibasi-banner.png" width="720" alt="Çeşnicibaşı" />
+  <a href="https://play.google.com/store/apps/details?id=com.suedatekin.cesnicibasi"><img src="assets/cesnicibasi-banner.png" width="720" alt="Çeşnicibaşı" /></a>
 </p>
 
-Buzdolabındaki malzemelere göre **1400+ Türk yemeği tarifi** arasından en uygun olanları bulan Android uygulaması.
+<p align="center">
+  <b>✅ Google Play'de yayında</b><br/>
+  <a href="https://play.google.com/store/apps/details?id=com.suedatekin.cesnicibasi"><img src="assets/google-play-rozet.png" height="64" alt="Google Play'den indirin" /></a>
+</p>
+
+Buzdolabındaki malzemelere göre **1400+ Türk yemeği tarifi** arasından en uygun olanları bulan, **Google Play'de yayında** olan Android uygulaması.
 Dolaptaki ürünleri fotoğrafla tanıyor, son kullanma tarihlerini hatırlatıyor ve alışveriş listesini reyon reyon hazırlıyor.
 
 - 📷 **Gemini** ile buzdolabı fotoğrafından malzeme tanıma
@@ -133,6 +138,7 @@ Dolaptaki ürünleri fotoğrafla tanıyor, son kullanma tarihlerini hatırlatıy
 - 👩‍🍳 Adım adım pişirme modu, zamanlayıcı, porsiyon ayarı
 - 💎 Abonelikli **Plus**: yapay zekâ şef, haftalık yemek planı, beslenme takibi
 - 🌍 4 dil (Arapça ile sağdan sola destek), koyu tema, **Supabase** ile bulut
+- 💰 **AdMob** yerel ve geçiş reklamları, **Google Play Billing** ile 7 gün ücretsiz denemeli abonelik, sunucu tarafında satın alma doğrulaması
 
 <p align="center">
   <img src="assets/cesnicibasi-01.png" width="200" />
@@ -145,6 +151,9 @@ Dolaptaki ürünleri fotoğrafla tanıyor, son kullanma tarihlerini hatırlatıy
   <img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/AdMob-EA4335?logo=googleadmob&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Play%20Billing-414141?logo=googleplay&logoColor=white" />
+  <a href="https://play.google.com/store/apps/details?id=com.suedatekin.cesnicibasi"><img src="https://img.shields.io/badge/Google%20Play-%C4%B0ndir-1b5e3b?logo=googleplay&logoColor=white" /></a>
   <a href="https://suedatekin.github.io/cesnicibasi/"><img src="https://img.shields.io/badge/Web%20sayfas%C4%B1-%E2%86%92-1b5e3b" /></a>
 </p>
 
@@ -359,7 +368,7 @@ toptan satışı yapan kurumsal ürün kataloğu sitesi.
     <source media="(prefers-color-scheme: dark)" srcset="assets/uygulamalar/balonpatlat-koyu.png" />
     <img src="assets/uygulamalar/balonpatlat-acik.png" width="130" alt="Balon Patlat" title="Balon Patlat" />
   </picture></a>
-  <a href="https://suedatekin.github.io/cesnicibasi/"><picture>
+  <a href="https://play.google.com/store/apps/details?id=com.suedatekin.cesnicibasi"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/uygulamalar/cesnicibasi-koyu.png" />
     <img src="assets/uygulamalar/cesnicibasi-acik.png" width="130" alt="Çeşnicibaşı" title="Çeşnicibaşı" />
   </picture></a>
